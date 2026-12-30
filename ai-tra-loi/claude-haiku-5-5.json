@@ -1,0 +1,1048 @@
+{
+ "1-doc-cot/olivin-tours.xlsx": {
+  "ma_cau_hoi": "acb2d3d5327e",
+  "tra_loi": {
+   "dong_tieu_de": 3,
+   "thang_dung_truoc_ngay": false,
+   "cot": [
+    {
+     "cot": "A",
+     "truong": "ma_doan",
+     "chac_chan": true
+    },
+    {
+     "cot": "B",
+     "truong": "ten_doan",
+     "chac_chan": true
+    },
+    {
+     "cot": "C",
+     "truong": "so_khach",
+     "chac_chan": true
+    },
+    {
+     "cot": "D",
+     "truong": "loai_xe",
+     "chac_chan": true
+    },
+    {
+     "cot": "E",
+     "truong": "ngay",
+     "chac_chan": true
+    },
+    {
+     "cot": "F",
+     "truong": "hanh_trinh",
+     "chac_chan": true
+    },
+    {
+     "cot": "G",
+     "truong": "chuyen_bay",
+     "chac_chan": true
+    },
+    {
+     "cot": "H",
+     "truong": "gio_bay",
+     "chac_chan": true
+    },
+    {
+     "cot": "I",
+     "truong": "huong_dan",
+     "chac_chan": true
+    },
+    {
+     "cot": "J",
+     "truong": "khong_dung",
+     "chac_chan": true
+    }
+   ]
+  }
+ },
+ "1-doc-cot/ba-cay-cheo.xlsx": {
+  "ma_cau_hoi": "67aeb3ea72f5",
+  "tra_loi": {
+   "dong_tieu_de": 2,
+   "thang_dung_truoc_ngay": false,
+   "cot": [
+    {
+     "cot": "A",
+     "truong": "ma_doan",
+     "chac_chan": true
+    },
+    {
+     "cot": "B",
+     "truong": "ngay",
+     "chac_chan": true
+    },
+    {
+     "cot": "C",
+     "truong": "ten_doan",
+     "chac_chan": true
+    },
+    {
+     "cot": "D",
+     "truong": "so_khach",
+     "chac_chan": true
+    },
+    {
+     "cot": "E",
+     "truong": "loai_xe",
+     "chac_chan": true
+    },
+    {
+     "cot": "F",
+     "truong": "hanh_trinh",
+     "chac_chan": true
+    },
+    {
+     "cot": "G",
+     "truong": "gio_don",
+     "chac_chan": true
+    },
+    {
+     "cot": "H",
+     "truong": "noi_don",
+     "chac_chan": true
+    },
+    {
+     "cot": "I",
+     "truong": "ghi_chu",
+     "chac_chan": true
+    }
+   ]
+  }
+ },
+ "1-doc-cot/kite-river.xlsx": {
+  "ma_cau_hoi": "52344309a4c6",
+  "tra_loi": {
+   "dong_tieu_de": 4,
+   "thang_dung_truoc_ngay": true,
+   "cot": [
+    {
+     "cot": "A",
+     "truong": "ma_doan",
+     "chac_chan": true
+    },
+    {
+     "cot": "B",
+     "truong": "ten_doan",
+     "chac_chan": true
+    },
+    {
+     "cot": "C",
+     "truong": "so_khach",
+     "chac_chan": true
+    },
+    {
+     "cot": "D",
+     "truong": "loai_xe",
+     "chac_chan": true
+    },
+    {
+     "cot": "E",
+     "truong": "ngay",
+     "chac_chan": true
+    },
+    {
+     "cot": "F",
+     "truong": "hanh_trinh",
+     "chac_chan": true
+    },
+    {
+     "cot": "G",
+     "truong": "chuyen_bay",
+     "chac_chan": true
+    },
+    {
+     "cot": "H",
+     "truong": "gio_bay",
+     "chac_chan": false
+    },
+    {
+     "cot": "I",
+     "truong": "huong_dan",
+     "chac_chan": true
+    },
+    {
+     "cot": "J",
+     "truong": "khong_dung",
+     "chac_chan": true
+    }
+   ]
+  }
+ },
+ "1-doc-cot/dau-chan-nho.xlsx": {
+  "ma_cau_hoi": "80798cb96ab1",
+  "tra_loi": {
+   "dong_tieu_de": 3,
+   "thang_dung_truoc_ngay": false,
+   "cot": [
+    {
+     "cot": "A",
+     "truong": "ma_doan",
+     "chac_chan": true
+    },
+    {
+     "cot": "B",
+     "truong": "ten_doan",
+     "chac_chan": false
+    },
+    {
+     "cot": "C",
+     "truong": "so_khach",
+     "chac_chan": true
+    },
+    {
+     "cot": "D",
+     "truong": "loai_xe",
+     "chac_chan": true
+    },
+    {
+     "cot": "E",
+     "truong": "ngay",
+     "chac_chan": true
+    },
+    {
+     "cot": "F",
+     "truong": "hanh_trinh",
+     "chac_chan": true
+    },
+    {
+     "cot": "G",
+     "truong": "gio_don",
+     "chac_chan": true
+    },
+    {
+     "cot": "H",
+     "truong": "ghi_chu",
+     "chac_chan": true
+    },
+    {
+     "cot": "I",
+     "truong": "noi_don",
+     "chac_chan": true
+    },
+    {
+     "cot": "J",
+     "truong": "ghi_chu",
+     "chac_chan": false
+    }
+   ]
+  }
+ },
+ "2-doc-tuyen/thang": {
+  "ma_cau_hoi": "2c30e5414d2d",
+  "tra_loi": {
+   "tuyen": [
+    {
+     "so": 1,
+     "ma": [
+      "BT"
+     ],
+     "san_bay": "khong",
+     "chac_chan": false
+    },
+    {
+     "so": 2,
+     "ma": [
+      "BT-VL-CT"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 3,
+     "ma": [
+      "CD-HT"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 4,
+     "ma": [
+      "CD-SG"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 5,
+     "ma": [
+      "CT-SG",
+      "SB"
+     ],
+     "san_bay": "tien",
+     "chac_chan": true
+    },
+    {
+     "so": 6,
+     "ma": [
+      "CC-CITY"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 7,
+     "ma": [
+      "CT-CD"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 8,
+     "ma": [
+      "CT-RG"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 9,
+     "ma": [
+      "CT-SD-SG"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 10,
+     "ma": [
+      "CT-SG"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 11,
+     "ma": [
+      "CT-TS-CD"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 12,
+     "ma": [
+      "CG"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 13,
+     "ma": [
+      "CT-SG"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 14,
+     "ma": [
+      "SB"
+     ],
+     "san_bay": "don",
+     "chac_chan": true
+    },
+    {
+     "so": 15,
+     "ma": [
+      "SB+CITY"
+     ],
+     "san_bay": "don",
+     "chac_chan": true
+    },
+    {
+     "so": 16,
+     "ma": [
+      "SB"
+     ],
+     "san_bay": "don",
+     "chac_chan": true
+    },
+    {
+     "so": 17,
+     "ma": [],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 18,
+     "ma": [],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 19,
+     "ma": [
+      "MN"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 20,
+     "ma": [
+      "MN"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 21,
+     "ma": [
+      "SB+CITY"
+     ],
+     "san_bay": "don",
+     "chac_chan": true
+    },
+    {
+     "so": 22,
+     "ma": [
+      "BT-CT"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 23,
+     "ma": [
+      "MN"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 24,
+     "ma": [
+      "CB-CT"
+     ],
+     "san_bay": "khong",
+     "chac_chan": false
+    },
+    {
+     "so": 25,
+     "ma": [
+      "BT"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 26,
+     "ma": [
+      "SB"
+     ],
+     "san_bay": "don",
+     "chac_chan": true
+    },
+    {
+     "so": 27,
+     "ma": [
+      "SB"
+     ],
+     "san_bay": "tien",
+     "chac_chan": true
+    },
+    {
+     "so": 28,
+     "ma": [
+      "BT"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 29,
+     "ma": [
+      "BT-CT"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 30,
+     "ma": [
+      "TV"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 31,
+     "ma": [
+      "CITY"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 32,
+     "ma": [],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 33,
+     "ma": [
+      "CB-CT"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 34,
+     "ma": [
+      "CG"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 35,
+     "ma": [
+      "MT-BT"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 36,
+     "ma": [
+      "MN"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 37,
+     "ma": [
+      "TN-CC"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 38,
+     "ma": [
+      "SB"
+     ],
+     "san_bay": "don",
+     "chac_chan": true
+    },
+    {
+     "so": 39,
+     "ma": [
+      "SB+CITY"
+     ],
+     "san_bay": "don",
+     "chac_chan": true
+    },
+    {
+     "so": 40,
+     "ma": [
+      "CC"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 41,
+     "ma": [
+      "SB"
+     ],
+     "san_bay": "tien",
+     "chac_chan": true
+    },
+    {
+     "so": 42,
+     "ma": [
+      "SB"
+     ],
+     "san_bay": "tien",
+     "chac_chan": true
+    },
+    {
+     "so": 43,
+     "ma": [
+      "SB"
+     ],
+     "san_bay": "tien",
+     "chac_chan": true
+    },
+    {
+     "so": 44,
+     "ma": [
+      "SB"
+     ],
+     "san_bay": "tien",
+     "chac_chan": true
+    },
+    {
+     "so": 45,
+     "ma": [
+      "TN-CC"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 46,
+     "ma": [
+      "TV-CT"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 47,
+     "ma": [
+      "VT"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    },
+    {
+     "so": 48,
+     "ma": [
+      "SB"
+     ],
+     "san_bay": "don",
+     "chac_chan": true
+    },
+    {
+     "so": 49,
+     "ma": [
+      "SB+CITY"
+     ],
+     "san_bay": "don",
+     "chac_chan": true
+    },
+    {
+     "so": 50,
+     "ma": [
+      "SB"
+     ],
+     "san_bay": "don",
+     "chac_chan": true
+    },
+    {
+     "so": 51,
+     "ma": [
+      "SB"
+     ],
+     "san_bay": "don",
+     "chac_chan": true
+    },
+    {
+     "so": 52,
+     "ma": [
+      "SB"
+     ],
+     "san_bay": "don",
+     "chac_chan": true
+    },
+    {
+     "so": 53,
+     "ma": [
+      "CC-CITY"
+     ],
+     "san_bay": "khong",
+     "chac_chan": true
+    }
+   ]
+  }
+ },
+ "3-viet-email/veluna-travel-gui-lai.xlsx": {
+  "ma_cau_hoi": "64e492fd3441",
+  "tra_loi": {
+   "tieu_de": "Long Thịnh - Xác nhận một số đoàn trong lịch xe tháng 3",
+   "noi_dung": "Chào Ánh Dao,\n\nLong Thịnh cảm ơn VELUNA TRAVEL đã gửi lịch xe tháng 3. Có vài chỗ trong file cần Ánh Dao xác nhận giúp:\n\n- Đoàn Monsieur Gaspard TREVOUX: đoàn tô xám và không có số thứ tự, Long Thịnh đang hiểu là đã hủy. Nhờ Ánh Dao xác nhận giúp.\n- Đoàn Madame Ysaline FONTBRUNE: đoàn tô xám và không có số thứ tự, Long Thịnh đang hiểu là đã hủy. Nhờ Ánh Dao xác nhận giúp.\n- Đoàn Madame Eulalie MORVANEC: đoàn tô xám và không có số thứ tự, Long Thịnh đang hiểu là đã hủy. Nhờ Ánh Dao xác nhận giúp.\n- Đoàn Señor Ciro PEÑARREDONDA: ngày ghi 27/03/2003 trong khi các ngày khác đều là 2030, Long Thịnh đang hiểu là 27/03/2030. Nhờ Ánh Dao xác nhận giúp.\n- Đoàn Familia ZUMALAVE: số 27 và số 28 giống hệt nhau từ tên đến ngày, Long Thịnh đang hiểu chỉ có một đoàn. Nhờ Ánh Dao xác nhận giúp.\n\nCảm ơn Ánh Dao đã xem giúp.\n\nLong Thịnh",
+   "da_hoi": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ },
+ "3-viet-email/olivin-tours.xlsx": {
+  "ma_cau_hoi": "19c8e22cc955",
+  "tra_loi": {
+   "tieu_de": "Long Thịnh - Hỏi chuyến bay đoàn Gia đình LINDHOLT trong lịch xe tháng 3",
+   "noi_dung": "Chào Cẩm Nhung,\n\nLong Thịnh cảm ơn OLIVIN TOURS đã gửi lịch xe tháng 3. Có một chỗ cần Cẩm Nhung xác nhận giúp:\n\n- Đoàn Gia đình LINDHOLT: ngày 10/03 có đón ở sân bay nhưng chưa có chuyến bay. Cẩm Nhung cho Long Thịnh xin số hiệu và giờ hạ cánh của chuyến bay để đón khách đúng giờ.\n\nCảm ơn Cẩm Nhung đã xem giúp.\n\nLong Thịnh",
+   "da_hoi": [
+    1
+   ]
+  }
+ },
+ "3-viet-email/dau-chan-nho.xlsx": {
+  "ma_cau_hoi": "994f6bae0ede",
+  "tra_loi": {
+   "tieu_de": "Long Thịnh - Hỏi thêm về đoàn 35 BÉ trong lịch xe tháng 3",
+   "noi_dung": "Chào Cô Lam,\n\nLong Thịnh cảm ơn Dấu Chân Nhỏ đã gửi lịch xe tháng 3. Có một chỗ trong file cần Cô xác nhận giúp:\n\n- Đoàn 35 BÉ: số khách ghi “35 bé + các cô”, chưa rõ tổng cộng bao nhiêu người. Cô cho Long Thịnh xin tổng số người đi (gồm bé và các cô) để xếp xe cho đúng.\n\nCảm ơn Cô đã xem giúp.\n\nLong Thịnh",
+   "da_hoi": [
+    1
+   ]
+  }
+ },
+ "4-xep-tai-xe/vong-1": {
+  "ma_cau_hoi": "bffec95c732e",
+  "tra_loi": {
+   "xep": [
+    {
+     "chuyen": "VELUNA 2/3",
+     "tai_xe": "LẬP",
+     "ly_do": "Xe nhà 16 chỗ, lúc 01/03 chưa có chuyến nào nên nhận đầu tiên."
+    },
+    {
+     "chuyen": "VELUNA 1/3",
+     "tai_xe": "TRẠCH",
+     "ly_do": "Xe nhà 16 chỗ còn trống lúc 01/03 21h50, đủ chỗ cho đơn 7 chỗ."
+    },
+    {
+     "chuyen": "VELUNA 3/3",
+     "tai_xe": "HOẠCH",
+     "ly_do": "Xe nhà 16 chỗ còn trống từ 02/03; HOẠCH sẽ chạy tiếp chuyến 3/3 quay lại."
+    },
+    {
+     "chuyen": "VELUNA 4/3",
+     "tai_xe": "ANH HOẠCH",
+     "ly_do": "Xe nhà 16 chỗ còn trống lúc 03/03 19h25, đơn 7 chỗ không cần xe ngoài."
+    },
+    {
+     "chuyen": "VELUNA 5/3",
+     "tai_xe": "DOANH",
+     "ly_do": "Xe nhà 16 chỗ còn trống lúc 04/03 07h00, không cần gọi xe ngoài."
+    },
+    {
+     "chuyen": "VELUNA 7/3",
+     "tai_xe": "TRẠCH",
+     "ly_do": "Vừa xong chuyến 1/3 hôm 04/03, còn trống lúc 05/03 06h40."
+    },
+    {
+     "chuyen": "KR-118",
+     "tai_xe": "HOẠCH",
+     "ly_do": "Vừa xong chuyến 3/3 chiều 04/03, còn trống lúc 05/03 07h00."
+    },
+    {
+     "chuyen": "VELUNA 6/3",
+     "tai_xe": "TÀI CHÍN",
+     "ly_do": "Xe nhà 16 chỗ còn trống lúc 05/03 09h05, đủ chỗ cho đơn 7 chỗ."
+    },
+    {
+     "chuyen": "VELUNA 8/3",
+     "tai_xe": "TÀI CHÍN",
+     "ly_do": "Xe nhà 16 chỗ; TÀI CHÍN xong chuyến 6/3 từ 05/03, đủ thời gian nghỉ."
+    },
+    {
+     "chuyen": "VELUNA 9/3",
+     "tai_xe": "TRẠCH",
+     "ly_do": "Vừa xong chuyến 7/3 sáng 07/03; LẬP cũng rảnh nhưng đã nghỉ lâu hơn."
+    },
+    {
+     "chuyen": "BCC 0803",
+     "tai_xe": "THÂN 29C",
+     "ly_do": "Đơn 29 chỗ, xe nhà 16 chỗ không đủ; gọi đúng xe ngoài 29 chỗ."
+    },
+    {
+     "chuyen": "VELUNA 11/3",
+     "tai_xe": "DOANH",
+     "ly_do": "HOẠCH giữ cho chuyến 3/3 quay lại; DOANH ít ngày chạy hơn AH, cùng rảnh."
+    },
+    {
+     "chuyen": "VELUNA 10/3",
+     "tai_xe": "ANH HOẠCH",
+     "ly_do": "AH là xe nhà 16 chỗ rảnh gần nhất; HOẠCH phải giữ cho chuyến 3/3 (tiếp)."
+    },
+    {
+     "chuyen": "VELUNA 3/3 (tiếp)",
+     "tai_xe": "HOẠCH",
+     "ly_do": "Đúng người đã chạy phần đầu chuyến 3/3, và còn trống lúc 08/03 15h25."
+    },
+    {
+     "chuyen": "VELUNA 12/3",
+     "tai_xe": "LẬP",
+     "ly_do": "Lúc 09/03 11h35 các xe nhà khác đều đang chạy, LẬP còn trống."
+    },
+    {
+     "chuyen": "OLV-3015",
+     "tai_xe": "HOẠCH",
+     "ly_do": "TRẠCH và HOẠCH cùng xong 09/03 19h50; HOẠCH ít ngày chạy hơn nên chọn."
+    },
+    {
+     "chuyen": "VELUNA 13/3",
+     "tai_xe": "TRẠCH",
+     "ly_do": "Lúc 10/03 09h55 chỉ TRẠCH còn trống trong xe nhà, đủ chỗ cho đơn 7 chỗ."
+    },
+    {
+     "chuyen": "VELUNA 14/3",
+     "tai_xe": "DOANH",
+     "ly_do": "DOANH vừa xong chuyến 11/3 hôm 10/03, còn trống lúc 11/03 17h45."
+    },
+    {
+     "chuyen": "VELUNA 16/3",
+     "tai_xe": "TÀI CHÍN",
+     "ly_do": "Lúc 12/03 06h40 các xe nhà khác đều đang chạy, TÀI CHÍN còn trống."
+    },
+    {
+     "chuyen": "VELUNA 1+/3",
+     "tai_xe": "NHÂM 7C",
+     "ly_do": "Lúc 12/03 13h20 xe nhà đều đang chạy, gọi xe ngoài 7 chỗ."
+    },
+    {
+     "chuyen": "VELUNA 15/3",
+     "tai_xe": "SỬU 16C",
+     "ly_do": "Lúc 12/03 17h15 xe nhà đều đang chạy, gọi đúng xe ngoài 16 chỗ."
+    },
+    {
+     "chuyen": "VELUNA 17/3",
+     "tai_xe": "DOANH",
+     "ly_do": "DOANH vừa xong chuyến 14/3 sáng 13/03, còn trống lúc 13/03 14h30."
+    },
+    {
+     "chuyen": "OLV-3021",
+     "tai_xe": "TRẠCH",
+     "ly_do": "TRẠCH vừa xong chuyến 13/3 sáng 14/03, còn trống lúc 14/03 11h35."
+    },
+    {
+     "chuyen": "VELUNA 18/3",
+     "tai_xe": "LẬP",
+     "ly_do": "LẬP vừa xong chuyến 12/3 tối 13/03, còn trống lúc 14/03 17h45."
+    },
+    {
+     "chuyen": "VELUNA 19/3",
+     "tai_xe": "TÀI CHÍN",
+     "ly_do": "TÀI CHÍN vừa xong chuyến 16/3 tối 14/03, còn trống lúc 15/03 06h40."
+    },
+    {
+     "chuyen": "VELUNA 21/3",
+     "tai_xe": "HOẠCH",
+     "ly_do": "HOẠCH vừa xong OLV-3015 tối 12/03, còn trống lúc 16/03 06h40."
+    },
+    {
+     "chuyen": "VELUNA 22/3",
+     "tai_xe": "TRẠCH",
+     "ly_do": "TRẠCH vừa xong OLV-3021 tối 16/03, còn trống lúc 17/03 11h35."
+    },
+    {
+     "chuyen": "KR-124",
+     "tai_xe": "ANH HOẠCH",
+     "ly_do": "Lúc 18/03 09h55 AH là xe nhà 16 chỗ duy nhất còn trống."
+    },
+    {
+     "chuyen": "VELUNA 23/3",
+     "tai_xe": "SỬU 16C",
+     "ly_do": "Lúc 18/03 13h20 xe nhà đều đang chạy, gọi đúng xe ngoài 16 chỗ."
+    },
+    {
+     "chuyen": "VELUNA 24/3",
+     "tai_xe": "NHÂM 7C",
+     "ly_do": "Lúc 18/03 14h30 xe nhà đều đang chạy, gọi xe ngoài 7 chỗ."
+    },
+    {
+     "chuyen": "BCC 1903",
+     "tai_xe": "LẬP",
+     "ly_do": "LẬP vừa xong chuyến 18/3 tối 18/03, còn trống lúc 19/03 06h30."
+    },
+    {
+     "chuyen": "VELUNA 25/3",
+     "tai_xe": "TÀI CHÍN",
+     "ly_do": "TÀI CHÍN vừa xong chuyến 19/3 chiều 18/03, còn trống lúc 19/03 09h55."
+    },
+    {
+     "chuyen": "VELUNA 26/3",
+     "tai_xe": "LẬP",
+     "ly_do": "LẬP vừa xong BCC 1903 chiều 19/03, còn trống lúc 20/03 06h40."
+    },
+    {
+     "chuyen": "VELUNA 27/3",
+     "tai_xe": "TRẠCH",
+     "ly_do": "TRẠCH vừa xong chuyến 22/3 sáng 21/03, còn trống lúc 21/03 19h25."
+    },
+    {
+     "chuyen": "VELUNA 29/3",
+     "tai_xe": "ANH HOẠCH",
+     "ly_do": "AH vừa xong KR-124 chiều 20/03, còn trống lúc 22/03 06h40."
+    },
+    {
+     "chuyen": "DCN 2203",
+     "tai_xe": "DẬU 45C",
+     "ly_do": "Đơn 45 chỗ, không xe nhà nào đủ chỗ; gọi đúng xe ngoài 45 chỗ."
+    },
+    {
+     "chuyen": "VELUNA 30/3",
+     "tai_xe": "HOẠCH",
+     "ly_do": "HOẠCH vừa xong chuyến 21/3 sáng 19/03, còn trống lúc 22/03 09h55."
+    },
+    {
+     "chuyen": "VELUNA 32/3",
+     "tai_xe": "LẬP",
+     "ly_do": "LẬP vừa xong chuyến 26/3 sáng 23/03, còn trống lúc 24/03 17h15."
+    },
+    {
+     "chuyen": "VELUNA 2+/3",
+     "tai_xe": "TRẠCH",
+     "ly_do": "TRẠCH vừa xong chuyến 27/3 chiều 24/03, còn trống lúc 24/03 19h25."
+    },
+    {
+     "chuyen": "VELUNA 33/3",
+     "tai_xe": "HOẠCH",
+     "ly_do": "HOẠCH vừa xong chuyến 30/3 đêm 24/03, còn trống lúc 25/03 09h55."
+    },
+    {
+     "chuyen": "OLV-3027",
+     "tai_xe": "TÀI CHÍN",
+     "ly_do": "TÀI CHÍN vừa xong chuyến 25/3 tối 21/03, còn trống lúc 26/03 07h00."
+    },
+    {
+     "chuyen": "VELUNA 34/3",
+     "tai_xe": "TRẠCH",
+     "ly_do": "TRẠCH vừa xong chuyến 2+/3 sáng 26/03, còn trống lúc 26/03 09h55."
+    },
+    {
+     "chuyen": "VELUNA 35/3",
+     "tai_xe": "ANH HOẠCH",
+     "ly_do": "AH vừa xong chuyến 29/3 sáng 27/03, còn trống lúc 27/03 11h35."
+    },
+    {
+     "chuyen": "VELUNA 36/3",
+     "tai_xe": "TÀI CHÍN",
+     "ly_do": "TÀI CHÍN vừa xong OLV-3027 chiều 28/03, còn trống lúc 28/03 21h50."
+    },
+    {
+     "chuyen": "VELUNA 37/3",
+     "tai_xe": "ANH HOẠCH",
+     "ly_do": "AH vừa xong chuyến 35/3 chiều 30/03, còn trống lúc 31/03 09h55."
+    },
+    {
+     "chuyen": "VELUNA 38/3",
+     "tai_xe": "TÀI CHÍN",
+     "ly_do": "TÀI CHÍN vừa xong chuyến 36/3 sáng 01/04, còn trống lúc 01/04 13h20."
+    },
+    {
+     "chuyen": "VELUNA 39/3",
+     "tai_xe": "TRẠCH",
+     "ly_do": "TRẠCH vừa xong chuyến 34/3 tối 31/03, còn trống lúc 02/04 14h30."
+    },
+    {
+     "chuyen": "VELUNA 40/3",
+     "tai_xe": "HOẠCH",
+     "ly_do": "HOẠCH xong chuyến 33/3 chiều 29/03, gần nhất trong các xe nhà còn trống."
+    }
+   ]
+  }
+ },
+ "5-hoi-dap/Mỗi công ty có mấy đoàn?": {
+  "ma_cau_hoi": "bfac84b96f16",
+  "tra_loi": {
+   "tra_loi_duoc": true,
+   "sql": "SELECT cong_ty, COUNT(*) AS so_doan FROM doan WHERE da_huy = 0 GROUP BY cong_ty ORDER BY so_doan DESC",
+   "cau_tra_loi": "Số đoàn của từng công ty trong tháng 3 (không tính đoàn đã hủy) là: {ket_qua}"
+  }
+ },
+ "5-hoi-dap/Ngày 12/3 có mấy xe chạy?": {
+  "ma_cau_hoi": "bebf640c2b9e",
+  "tra_loi": {
+   "tra_loi_duoc": true,
+   "sql": "SELECT COUNT(DISTINCT tai_xe) AS so_xe FROM ngay WHERE ngay = '2030-03-12' AND so_km > 0",
+   "cau_tra_loi": "Ngày 12/3, số xe chạy (không tính khách không dùng xe) là: {ket_qua}"
+  }
+ },
+ "5-hoi-dap/Anh Lập tháng này làm mấy ngày?": {
+  "ma_cau_hoi": "559013dd9f54",
+  "tra_loi": {
+   "tra_loi_duoc": true,
+   "sql": "SELECT ngay_lam FROM tai_xe WHERE ten = 'LẬP'",
+   "cau_tra_loi": "Tài xế LẬP tháng này làm số ngày là: {ket_qua}"
+  }
+ },
+ "5-hoi-dap/Còn phải trả xe ngoài tổng cộng bao nhiêu?": {
+  "ma_cau_hoi": "974f64ee7128",
+  "tra_loi": {
+   "tra_loi_duoc": true,
+   "sql": "SELECT SUM(con_tra) AS tong_con_tra FROM tai_xe WHERE xe_nha = 0",
+   "cau_tra_loi": "Tổng số tiền còn phải trả cho các xe ngoài là: {ket_qua} đồng"
+  }
+ },
+ "5-hoi-dap/Tổng báo giá của Veluna là bao nhiêu?": {
+  "ma_cau_hoi": "cea22656830c",
+  "tra_loi": {
+   "tra_loi_duoc": true,
+   "sql": "SELECT SUM(tien) AS tong_bao_gia FROM doan WHERE cong_ty = 'VELUNA TRAVEL' AND da_huy = 0",
+   "cau_tra_loi": "Tổng báo giá của VELUNA TRAVEL trong tháng 3 (không tính đoàn đã hủy) là: {ket_qua} đồng"
+  }
+ },
+ "5-hoi-dap/Những đoàn nào đi Mũi Né?": {
+  "ma_cau_hoi": "c7cafedea05c",
+  "tra_loi": {
+   "tra_loi_duoc": true,
+   "sql": "SELECT DISTINCT d.ma, d.cong_ty FROM doan d JOIN ngay n ON n.ma_doan = d.ma WHERE d.da_huy = 0 AND (n.hanh_trinh LIKE '%Mũi Né%' OR n.hanh_trinh LIKE '%MŨI NÉ%' OR n.hanh_trinh LIKE '%Mui Ne%' OR n.hanh_trinh LIKE '%MUI NE%') ORDER BY d.ma",
+   "cau_tra_loi": "Các đoàn đi Mũi Né trong tháng 3 (không tính đoàn đã hủy), gồm mã đoàn và công ty: {ket_qua}"
+  }
+ },
+ "5-hoi-dap/Ngày 23/3 xe nhà nào còn trống?": {
+  "ma_cau_hoi": "462497c660d8",
+  "tra_loi": {
+   "tra_loi_duoc": true,
+   "sql": "SELECT t.ten FROM tai_xe t WHERE t.xe_nha = 1 AND t.ten NOT IN (SELECT n.tai_xe FROM ngay n WHERE n.ngay = '2030-03-23') AND NOT (COALESCE(t.nghi_tu, '') <> '' AND '2030-03-23' BETWEEN t.nghi_tu AND t.nghi_den) ORDER BY t.ten",
+   "cau_tra_loi": "Ngày 23/3, các xe nhà còn trống (chưa có đoàn và không nghỉ) là: {ket_qua}"
+  }
+ },
+ "5-hoi-dap/Đoàn nào bị hủy?": {
+  "ma_cau_hoi": "75e45ee01253",
+  "tra_loi": {
+   "tra_loi_duoc": true,
+   "sql": "SELECT ma, ten FROM doan WHERE da_huy = 1 ORDER BY ma",
+   "cau_tra_loi": "Các đoàn đã hủy trong tháng 3 là: {ket_qua}"
+  }
+ },
+ "5-hoi-dap/Đoàn nào đông khách nhất?": {
+  "ma_cau_hoi": "4cac08ebbf17",
+  "tra_loi": {
+   "tra_loi_duoc": true,
+   "sql": "SELECT ma, so_khach FROM doan WHERE da_huy = 0 AND so_khach = (SELECT MAX(so_khach) FROM doan WHERE da_huy = 0) ORDER BY ma",
+   "cau_tra_loi": "Đoàn đông khách nhất trong tháng 3 (không tính đoàn đã hủy; nếu nhiều đoàn cùng số khách thì liệt kê hết) là: {ket_qua}"
+  }
+ },
+ "5-hoi-dap/Có đoàn nào nhờ thu hộ tiền không?": {
+  "ma_cau_hoi": "3e8fbb33c5fb",
+  "tra_loi": {
+   "tra_loi_duoc": true,
+   "sql": "SELECT ma, cong_ty FROM doan WHERE da_huy = 0 AND (ghi_chu LIKE '%thu hộ%' OR ghi_chu LIKE '%thu ho%' OR ghi_chu LIKE '%thu tiền%' OR ghi_chu LIKE '%thu tien%') ORDER BY ma",
+   "cau_tra_loi": "Các đoàn nhờ thu hộ tiền (theo ghi chú của công ty, không tính đoàn đã hủy) là: {ket_qua}"
+  }
+ },
+ "5-hoi-dap/Trừ xăng dầu với lương tài xế thì tháng này lời bao nhiêu?": {
+  "ma_cau_hoi": "63b791cf4274",
+  "tra_loi": {
+   "tra_loi_duoc": false,
+   "sql": "",
+   "cau_tra_loi": "Chưa tính được số lời tháng này vì dữ liệu không có chi phí xăng dầu (không có cột giá hay lượng xăng), và không có lương của tài xế xe nhà (cột tien_thue chỉ có ở xe ngoài). Cần bổ sung chi phí xăng dầu và lương tài xế xe nhà thì mới trừ được."
+  }
+ },
+ "5-hoi-dap/Tháng 2 chạy được bao nhiêu km?": {
+  "ma_cau_hoi": "3c01a5d6c36b",
+  "tra_loi": {
+   "tra_loi_duoc": false,
+   "sql": "",
+   "cau_tra_loi": "Chưa trả lời được: dữ liệu chỉ có lịch xe tháng 3/2030, không có lịch tháng 2 nên thiếu số km của tháng 2. Cần thêm lịch xe tháng 2 mới tính được."
+  }
+ },
+ "4-xep-tai-xe/vong-2": {
+  "ma_cau_hoi": "95f1f1abf179",
+  "tra_loi": {
+   "xep": [
+    {
+     "chuyen": "VELUNA 23/3",
+     "tai_xe": "DOANH",
+     "ly_do": "DOANH là xe nhà 16 chỗ, trống suốt chuyến này; xe nhà được ưu tiên trước xe ngoài."
+    }
+   ]
+  }
+ }
+}
