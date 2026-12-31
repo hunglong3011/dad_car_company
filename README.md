@@ -7,6 +7,7 @@ Repo này là bản demo cho một ý tưởng: **AI đọc lịch xe và xếp 
 ![Bảng xếp tài xế trên trang demo](docs/anh-bang-xep-xe.png)
 
 - **Trang demo:** [hunglong3011.github.io/dad_car_company/web](https://hunglong3011.github.io/dad_car_company/web/), hoặc tải repo về rồi mở file `web/index.html`.
+- **Slide:** [docs/slides.pdf](docs/slides.pdf), 15 trang
 - **Chấm phần AI:** [docs/danh-gia-ai.md](docs/danh-gia-ai.md)
 - **Vì sao làm và làm tới đâu:** [docs/prd.md](docs/prd.md)
 
