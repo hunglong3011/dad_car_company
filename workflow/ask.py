@@ -1,6 +1,6 @@
 """Ô hỏi đáp. Ba hỏi bằng lời, AI viết câu truy vấn, code chạy câu đó rồi điền kết quả.
 
-AI chỉ biết có những bảng và cột nào, không thấy dữ liệu và không tự viết con số nào.
+AI chỉ biết tên bảng, tên cột, tên công ty và tài xế, không thấy số liệu và không tự viết con số nào.
 Nhờ vậy số trong câu trả lời luôn là số code tính ra ở bảy bước trước.
 """
 

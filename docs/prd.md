@@ -43,7 +43,7 @@ Ba mình điều hành công ty xe du lịch Long Thịnh bằng Excel. Mỗi th
 | Đọc hành trình | Các câu hành trình và bảng tên tuyến | Mã tuyến của từng câu, chắc hay chưa chắc |
 | Soạn email | Danh sách chỗ lạ code đã tìm ra | Email nháp |
 | Xếp tài xế | Quy tắc, số chỗ và ngày nghỉ của từng xe, giờ của từng chuyến | Ai chạy chuyến nào, vì sao |
-| Hỏi đáp | Câu hỏi và tên các bảng, các cột | Câu truy vấn |
+| Hỏi đáp | Câu hỏi, tên các bảng và cột, tên công ty và tài xế | Câu truy vấn |
 
 AI không nhận bảng đơn giá trong việc nào cả.
 
@@ -85,7 +85,7 @@ Bản demo mới chứng minh được là quy trình chạy đúng trên dữ l
 |---|---|
 | AI nói nghe hợp lý mà sai | Điều gì kiểm được thì code kiểm. Đã gặp thật một lần, [xem ở đây](danh-gia-ai.md#lỗi-đáng-nhớ-nhất-haiku-bỏ-quên-một-chiếc-xe) |
 | Quy tắc viết ra khác với cách ba thật sự làm, hoặc thiếu điều ba thấy hiển nhiên, như chạy mấy ngày liền thì phải nghỉ | Ba đọc và sửa file quy tắc trước khi chạy thật |
-| Dữ liệu thật gửi cho AI có tên khách, ở tám dòng đầu của file và ở danh sách chỗ cần hỏi | Phải che tên trước khi gửi, và xem lại theo [Luật Bảo vệ dữ liệu cá nhân](https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Luat-Bao-ve-du-lieu-ca-nhan-2025-so-91-2025-QH15-625628.aspx) |
+| Dữ liệu thật gửi cho AI có tên khách (tám dòng đầu của file, danh sách chỗ cần hỏi) và tên tài xế (khi xếp xe, khi hỏi đáp) | Phải che tên trước khi gửi, và xem lại theo [Luật Bảo vệ dữ liệu cá nhân](https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Luat-Bao-ve-du-lieu-ca-nhan-2025-so-91-2025-QH15-625628.aspx) |
 | File thật lộn xộn hơn file giả | Chạy thử với file của các tháng cũ trước |
 
 ## 8. Bước tiếp theo nếu ba muốn dùng thật

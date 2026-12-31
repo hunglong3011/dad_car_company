@@ -3,8 +3,8 @@
 AI nhận quy tắc viết bằng chữ (prompts/quy-tac-xep-xe.md), danh sách xe và danh sách chuyến,
 rồi chọn mỗi chuyến đúng một người, kèm một câu lý do để ba duyệt.
 Code không chọn thay AI, chỉ kiểm năm điều đầu trong quy tắc: chuyến nào cũng có người chạy, xe đủ chỗ,
-không ai trùng giờ, không ai chạy ngày xin nghỉ, không thuê ngoài khi xe nhà còn trống.
-Sai chỗ nào thì gửi đúng chỗ đó cho AI sửa. Sau ba vòng mà còn sai thì để trống chuyến đó cho ba xếp.
+không ai trùng giờ, không ai chạy ngày xin nghỉ, không thuê ngoài khi có xe nhà trống suốt chuyến.
+Sai chỗ nào thì gửi đúng chỗ đó cho AI sửa. Sau 3 vòng mà còn sai thì để trống chuyến đó cho ba xếp.
 """
 
 from __future__ import annotations

@@ -66,7 +66,7 @@
     <span class="stop">1</span>
     <h2>Đọc file lịch xe</h2>
     <dl class="who">
-      <div class="ai" data-task="1-doc-cot"><dt>AI</dt><dd>Hiểu cột lạ và câu hành trình lạ, soạn email hỏi lại</dd></div>
+      <div class="ai" data-task="1-doc-cot"><dt>AI</dt><dd>Hiểu cột lạ và câu hành trình, soạn email hỏi lại</dd></div>
       <div><dt>Code</dt><dd>Chép dữ liệu, sửa ngày, bỏ đoàn trùng, so hai lần gửi</dd></div>
       <div><dt>Ba duyệt</dt><dd>Xem chỗ AI chưa chắc, đọc rồi gửi email</dd></div>
     </dl>
@@ -114,7 +114,7 @@
     <p>
       <a href="https://github.com/hunglong3011/dad_car_company/blob/main/prompts/quy-tac-xep-xe.md">Quy tắc xếp xe</a>
       được viết bằng chữ và đưa cho AI. AI xếp xong thì code kiểm: chuyến nào cũng có người chạy,
-      xe đủ chỗ, không ai trùng giờ, không ai chạy ngày xin nghỉ, và không thuê ngoài khi xe nhà còn trống.
+      xe đủ chỗ, không ai trùng giờ, không ai chạy ngày xin nghỉ, và không thuê ngoài khi có xe nhà trống suốt chuyến.
     </p>
     <p id="roster-result"></p>
     <div id="board" class="scroll board"></div>
@@ -128,7 +128,7 @@
     <h2>Báo lịch cho tài xế</h2>
     <dl class="who">
       <div class="none"><dt>AI</dt><dd>Không dùng</dd></div>
-      <div><dt>Code</dt><dd>Mỗi tài xế một sheet và một tin nhắn</dd></div>
+      <div><dt>Code</dt><dd>Ghi bảng điều xe, mỗi tài xế một sheet, kèm một tin nhắn</dd></div>
       <div><dt>Ba duyệt</dt><dd>Dán tin nhắn gửi cho tài xế</dd></div>
     </dl>
     <p>Sheet và tin nhắn cùng lấy từ kết quả bước 3, nên đổi tài xế thì cả hai đổi theo.</p>
@@ -184,7 +184,7 @@
     <span class="stop end"></span>
     <h2>Hỏi số liệu trong tháng</h2>
     <dl class="who">
-      <div class="ai" data-task="5-hoi-dap"><dt>AI</dt><dd>Đổi câu hỏi thành câu truy vấn, không thấy dữ liệu</dd></div>
+      <div class="ai" data-task="5-hoi-dap"><dt>AI</dt><dd>Đổi câu hỏi thành câu truy vấn, không thấy số liệu</dd></div>
       <div><dt>Code</dt><dd>Chạy câu truy vấn, điền con số vào câu trả lời</dd></div>
       <div><dt>Ba duyệt</dt><dd>Hỏi bằng lời thường, đọc câu trả lời</dd></div>
     </dl>

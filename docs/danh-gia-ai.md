@@ -5,7 +5,7 @@ Quy trình giao cho AI năm việc. Bài này trả lời ba câu: AI làm có �
 ## Cách chấm
 
 - **Dữ liệu:** lịch xe giả của tháng 3/2030, gồm 6 file của 5 công ty.
-- **Ba model:** Claude Haiku 5.5, Sonnet 5.6 và Opus 5.6. Mỗi model làm cả năm việc một lần, cùng một đề bài.
+- **Ba model:** Claude Haiku 5.5, Sonnet 5.6 và Opus 5.6. Mỗi model làm cả năm việc một lần, cùng một đề bài. Riêng đề bài đọc hành trình phải viết lại một lần sau khi Haiku làm thử, kể ở phần cuối bài.
 - **Đáp án** nằm trong [`evaluation/dap-an.json`](../evaluation/dap-an.json): cột nào là gì, câu hành trình nào là tuyến nào, và câu truy vấn mẫu cho 12 câu hỏi. Đáp án này cũng do AI soạn theo dữ liệu gốc. Phần tuyến, km và tiền đã được một AI khác tính lại từ đầu và khớp, nhưng chưa có người nào dò từng dòng.
 - **Việc xếp tài xế** không có một đáp án đúng duy nhất. Vì vậy đo bằng số chỗ sai mà code bắt được, tiền thuê xe ngoài, và xe nhà có chạy đều không. Kết quả được so với một cách xếp chỉ dùng code, trong [`evaluation/rules_only.py`](../evaluation/rules_only.py).
 - **Câu trả lời** lấy từ ba model chạy trong Claude Code, với đúng đề bài và dữ liệu mà chương trình gửi đi. Chưa lần nào gọi qua API.
@@ -66,7 +66,16 @@ Lý do của Sonnet được dò từng câu với lịch xe lúc đó và đún
 
 ## Tốn bao nhiêu
 
-Chưa đo được, vì chưa gọi API thật. Nhưng tính được mức trần. Một tháng có 21 lần hỏi (4 file có cột lạ, 1 lần đọc hành trình, 3 email, 1 lần xếp xe, 12 câu hỏi), mỗi lần code cho AI trả lời tối đa 32.000 token. Theo giá công bố tháng 12/2026 thì cả tháng không quá 0,7 đô la Mỹ. Nếu AI phải xếp xe đủ ba vòng thì không quá 1,4 đô la.
+Giá công bố tháng 12/2026, tính bằng đô la Mỹ cho một triệu token ([bảng giá của Anthropic](https://platform.claude.com/docs/en/about-claude/pricing)):
+
+| | Haiku 5.5 | Sonnet 5.6 | Opus 5.6 |
+|---|---|---|---|
+| Chữ gửi vào | 0,1 | 2 | 4 |
+| Chữ AI viết ra | 0,5 | 10 | 20 |
+
+Tức là mỗi token của Sonnet đắt gấp 20 lần Haiku, của Opus gấp 40 lần.
+
+Cả tháng hết bao nhiêu thì chưa đo được, vì chưa gọi API thật. Nhưng tính được mức trần. Một tháng có 21 lần hỏi (4 file có cột lạ, 1 lần đọc hành trình, 3 email, 1 lần xếp xe, 12 câu hỏi), mỗi lần code cho AI trả lời tối đa 32.000 token. Theo giá trên thì cả tháng không quá 0,7 đô la Mỹ. Nếu AI phải xếp xe đủ ba vòng thì không quá 1,4 đô la.
 
 ## Chạy lại
 

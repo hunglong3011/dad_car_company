@@ -21,12 +21,12 @@ Chép tay một đoàn qua năm bảng thì chỗ nào cũng có thể gõ sai, 
 
 | Bước | AI | Code | Ba duyệt |
 |---|---|---|---|
-| 1. Đọc file lịch xe | **Hiểu cột lạ, hiểu câu hành trình lạ, soạn email hỏi lại** | Chép dữ liệu, sửa ngày, bỏ đoàn trùng, so hai lần gửi | Xem chỗ AI chưa chắc, đọc rồi gửi email |
+| 1. Đọc file lịch xe | **Hiểu cột lạ, hiểu câu hành trình, soạn email hỏi lại** | Chép dữ liệu, sửa ngày, bỏ đoàn trùng, so hai lần gửi | Xem chỗ AI chưa chắc, đọc rồi gửi email |
 | 2. Vào booking | | Xếp mỗi đoàn một khối theo ngày | Xem lại danh sách đoàn |
 | 3. Xếp tài xế | **Chọn một người cho mỗi chuyến, kèm lý do** | Kiểm năm điều, sai chỗ nào gửi lại cho AI sửa | Đọc lý do, đồng ý hoặc đổi người |
-| 4. Báo lịch cho tài xế | | Mỗi tài xế một sheet và một tin nhắn | Gửi cho tài xế |
+| 4. Báo lịch cho tài xế | | Ghi bảng điều xe, mỗi tài xế một sheet, kèm một tin nhắn | Gửi cho tài xế |
 | 5. Tính km và báo giá | | Tra km theo tuyến, nhân đơn giá, cộng tiền | Xem lại rồi gửi báo giá |
-| 6. Bảng xuất hóa đơn | | Ghi từng khoản tiền và biển số | Dò lại rồi xuất hóa đơn |
+| 6. Bảng xuất hóa đơn | | Ghi từng khoản tiền và biển số. Chỉ công ty lớn nhất cần bảng này | Dò lại rồi xuất hóa đơn |
 | 7. Quyết toán xe ngoài | | Tính tiền thuê, trừ tiền đã ứng | Trừ thêm tiền tài xế đã thu hộ công ty (nếu có) rồi trả |
 | Ô hỏi đáp | **Đổi câu hỏi thành câu truy vấn** | Chạy câu truy vấn, điền con số | Hỏi bằng lời thường |
 
@@ -43,8 +43,8 @@ AI có thể sai, nên mỗi chỗ dùng AI đều có cách chặn:
 | Đọc cột lạ ([đề bài](prompts/1-doc-cot.md)) | Cùng là số khách mà nơi ghi “SL”, nơi ghi “Pax”, nơi ghi “Sĩ số” | AI chỉ được chọn trong danh sách có sẵn, chưa chắc thì phải báo. Bỏ sót cột hay thiếu cột bắt buộc thì code dừng lại |
 | Đọc hành trình ([đề bài](prompts/2-doc-tuyen.md)) | “Floating market, back to Saigon” phải hiểu ra là tuyến Cần Thơ về Sài Gòn | AI chỉ chọn mã tuyến có trong bảng km, không viết số km. Bỏ sót câu nào thì code dừng lại. Câu chưa chắc đứng đầu danh sách để ba xem trước. Sai mà vẫn nói chắc thì tiền sai theo, nên ba phải lướt cả bảng |
 | Soạn email ([đề bài](prompts/3-viet-email.md)) | Viết lại mấy chỗ lạ thành lời lịch sự | Chỗ lạ do code tìm. Code dò xem email có hỏi sót chỗ nào hay tự thêm con số nào không. Ba đọc rồi mới gửi |
-| Xếp tài xế ([đề bài](prompts/4-xep-tai-xe.md), [quy tắc](prompts/quy-tac-xep-xe.md)) | Quy tắc viết bằng chữ, phải nhìn cả tháng một lượt | Code kiểm năm điều đầu của quy tắc, sai thì gửi lại, tối đa ba vòng. Vẫn sai thì để trống cho ba xếp. Bốn điều ưu tiên còn lại thì ba đọc lý do để xem |
-| Hỏi đáp ([đề bài](prompts/5-hoi-dap.md)) | Ba hỏi bằng lời thường | AI không thấy dữ liệu, chỉ viết câu truy vấn, con số do code điền. Nhưng câu truy vấn chạy được mà hiểu sai ý thì code không biết, nên nó luôn hiện bên dưới câu trả lời để dò lại |
+| Xếp tài xế ([đề bài](prompts/4-xep-tai-xe.md), [quy tắc](prompts/quy-tac-xep-xe.md)) | Quy tắc viết bằng chữ, phải nhìn cả tháng một lượt | Code kiểm năm điều đầu của quy tắc, sai thì gửi lại, tối đa 3 vòng. Vẫn sai thì để trống cho ba xếp. Bốn điều ưu tiên còn lại thì ba đọc lý do để xem |
+| Hỏi đáp ([đề bài](prompts/5-hoi-dap.md)) | Ba hỏi bằng lời thường | AI chỉ biết tên bảng, tên cột, tên công ty và tài xế, không thấy số liệu. Nó viết câu truy vấn, con số do code điền. Nhưng câu truy vấn chạy được mà hiểu sai ý thì code không biết, nên nó luôn hiện bên dưới câu trả lời để dò lại |
 
 ## Kết quả
 
@@ -52,7 +52,7 @@ Chạy trên dữ liệu giả của một tháng: 6 mail, 12 tài xế, 49 đo�
 
 - **Tiền:** báo giá tháng của công ty lớn nhất ra đúng 177.211.955 đ, từng đoàn đều khớp đáp án. File làm tay giả của cùng tháng chỉ lệch 484.545 đ, nhìn tổng thì tưởng gần đúng. Thật ra nó tính dư 3.894.000 đ cho một đoàn đã hủy và tính sót 4.378.545 đ ở chỗ khác, hai phần bù nhau nên khó thấy.
 - **Lỗi chép:** file quy trình ghi ra không dính lỗi nào trong 11 lỗi của file làm tay.
-- **AI:** đọc đúng 39/39 cột lạ và 53/53 câu hành trình, hỏi đủ 7 chỗ cần hỏi, trả lời đúng 12/12 câu. Xếp 48 chuyến, code không thấy chỗ sai nào.
+- **AI:** đọc đúng 39/39 cột lạ, hỏi đủ 7 chỗ cần hỏi, trả lời đúng 12/12 câu. Đọc hành trình thì lần đầu đúng 50/53 câu, viết đề bài rõ hơn rồi mới đúng cả 53. Xếp 48 chuyến, code không thấy chỗ sai nào.
 
 Đây là điểm trên dữ liệu giả, không nói lên độ chính xác ngoài đời. Cách chấm ba model, lỗi đáng nhớ nhất và những điều chưa biết nằm trong [docs/danh-gia-ai.md](docs/danh-gia-ai.md).
 
